@@ -1,0 +1,312 @@
+@import "tailwindcss";
+
+:root {
+  /* Background Colors */
+  --background: #fff5e6;
+  --navbar: #f7e0c1;
+
+  /* Brand Colors */
+  --brown: #3c1c19;
+  --yellow: #fed350;
+  --green: #123a14;
+  --white: #ffffff;
+  --pink: #fff5e6;
+  --orange: #ff8223;
+  --red: #ff6347;
+  --contact-pink: #f2e3c6;
+
+  /* Text Colors */
+  --gray: #a99e9e;
+  --black: #000000;
+}
+
+@theme inline {
+  /* Background */
+  --color-background: var(--background);
+  --color-navbar: var(--navbar);
+
+  /* Colors */
+  --color-brown: var(--brown);
+  --color-yellow: var(--yellow);
+  --color-green: var(--green);
+  --color-white: var(--white);
+  --color-pink: var(--pink);
+  --color-orange: var(--orange);
+  --color-red: var(--red);
+  --color-contact-pink: var(--contact-pink);
+
+  /* Text */
+  --color-gray: var(--gray);
+  --color-black: var(--black);
+
+  /* Fonts */
+  --font-inter: var(--font-inter);
+  --font-inria-serif: var(--font-inria-serif);
+  --font-kadwa: var(--font-kadwa);
+  --font-inknut-antiqua: var(--font-inknut);
+  --font-jacques-francois: var(--font-jacques);
+  --font-inria-sans: var(--font-inria-sans);
+}
+
+body {
+  height: full;
+}
+
+@layer components {
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #fff5e6;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #3c1c19;
+    border-radius: 100px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #3c1c19;
+  }
+}
+
+/* ---------------- Typography ---------------- */
+
+/* Book Now Button */
+.text-15-semiBold {
+  font-family: var(--font-inter);
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 16px;
+  letter-spacing: 0%;
+}
+
+/* Navbar Links */
+.nav-links {
+  font-family: var(--font-inter);
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 16px;
+  letter-spacing: 0%;
+}
+
+/* Hero Text */
+.text-18-medium {
+  font-family: var(--font-inter);
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 27px;
+  letter-spacing: 0%;
+}
+
+/* Logo Text */
+.text-19-bold {
+  font-family: var(--font-inria-sans);
+  font-weight: 700;
+  font-size: 19px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+/* Luxury Catering */
+.text-75-bold {
+  font-family: var(--font-inria-serif);
+  font-weight: 700;
+  font-size: 75px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+/* Reimagined */
+.text-65-regular {
+  font-family: var(--font-inria-serif);
+  font-weight: 400;
+  font-size: 65px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+/* Hero Buttons */
+.nav-menu-text {
+  font-family: var(--font-inter);
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 16px;
+  letter-spacing: 0%;
+}
+
+/* Stats Numbers */
+.text-31-regular {
+  font-family: var(--font-inria-serif);
+  font-weight: 400;
+  font-size: 31px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+/* Events Catered */
+.text-15-medium {
+  font-family: var(--font-inria-serif);
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.text-13-regular-infnut {
+  font-family: var(--font-inknut-antiqua);
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 100%;
+  letter-spacing: 26%;
+}
+
+.text-13-regular-inter {
+  font-family: var(--font-inter);
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+/* About Heading */
+.text-37-bold {
+  font-family: var(--font-inter);
+  font-weight: 700;
+  font-size: 37px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.text-18-italic {
+  font-family: var(--font-inter);
+  font-weight: 300;
+  font-size: 18px;
+  line-height: 22px;
+  letter-spacing: 0%;
+  font-style: italic;
+}
+
+.text-24-regular {
+  font-family: var(--font-jacques-francois);
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.text-16-medium {
+  font-family: var(--font-inter);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+}
+
+.text-18-regular {
+  font-family: var(--font-inter);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.text-21-semibold {
+  font-family: var(--font-inter);
+  font-weight: 600;
+  font-size: 21px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.text-13-regular-inter {
+  font-family: var(--font-inter);
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 19px;
+  letter-spacing: 0%;
+}
+
+.text-14-regular {
+  font-family: var(--font-kadwa);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.text-16-regular {
+  font-family: var(--font-inter);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.text-18-regular-inter {
+  font-family: var(--font-inter);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 22px;
+  letter-spacing: 0%;
+}
+
+.text-21-semibold-inter {
+  font-family: var(--font-inter);
+  font-weight: 600;
+  font-size: 21px;
+  line-height: 22px;
+  letter-spacing: 0%;
+}
+
+.text-14-regular-inter {
+  font-family: var(--font-inter);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 22px;
+  letter-spacing: 0%;
+}
+
+.text-15-regular-inter {
+  font-family: var(--font-inter);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 22px;
+  letter-spacing: -3%;
+}
+
+.text-14-semibold {
+  font-family: var(--font-inter);
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 100%;
+}
+
+.contact-btn {
+  font-family: var(--font-inter);
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 16px;
+  letter-spacing: -3%;
+}
+
+/* animation */
+.underline-animation {
+  position: relative;
+}
+
+.underline-animation::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background-color: currentColor;
+  transition: width 0.3s ease;
+}
+
+.underline-animation:hover::after {
+  width: 100%;
+}
